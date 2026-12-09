@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="uk" data-mode="browser">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Журнал справ · Практична робота № 8</title>
+<link rel="stylesheet" href="./style.css">
+<main>
+<header><h1>Журнал справ</h1><a href="./run.txt">Консольний вивід ↗</a></header>
+<p id="mode"></p>
+<section><h2>Нова справа</h2>
+<form id="form"><label>Назва<input id="title" required maxlength="150" placeholder="Наприклад, перевірити запити"></label>
+<label>Пріоритет<select id="priority"><option>1</option><option>2</option><option selected>3</option><option>4</option><option>5</option></select></label>
+<button>Додати</button></form></section>
+<section><h2>Список справ</h2><p id="summary" aria-live="polite"></p>
+<label>Показати<select id="filter"><option value="">Усі справи</option><option value="pending">Незавершені</option><option value="completed">Завершені</option></select></label>
+<ul id="list"></ul><p role="alert" id="error"></p></section></main>
+<script src="./app.js" defer></script></html>

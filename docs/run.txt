@@ -1,0 +1,13 @@
+База демонстрації: pz8_demo_6b19a9f6efedcbcd9539f0c0
+createTask → Описати схему | pending | id: 6b19a9f6efedcbcd9539f0c3
+createTask → Перевірити запити | pending | id: 6b19a9f6efedcbcd9539f0c5
+getAllTasks → Перевірити запити → Описати схему
+getTaskById + populate → Описати схему | виконавець: Олена
+updateTask → Описати схему | priority: 5
+markAsCompleted → Перевірити запити | completed
+getTasksByStatus(completed) → Перевірити запити
+getTasksSummary → {"pending":1,"completed":1}
+deleteTask → Описати схему | повторний пошук: null
+getTasksSummary → {"pending":0,"completed":1}
+updateTask(priority: 6) → ValidationError
+Усі перевірки пройдено.
