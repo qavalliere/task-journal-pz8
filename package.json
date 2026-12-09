@@ -1,0 +1,9 @@
+{
+  "name": "practical-8-task-journal",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Практична робота № 8. Облік справ засобами Mongoose",
+  "engines": { "node": ">=22.16.0" },
+  "scripts": { "demo": "node --env-file-if-exists=.env demo.js", "start": "node --env-file-if-exists=.env server.js" },
+  "dependencies": { "mongoose": "^8.16.0" }
+}
